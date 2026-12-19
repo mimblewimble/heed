@@ -6,3 +6,4 @@
 	path = lmdb-master3-sys/lmdb
 	url = https://git.openldap.org/openldap/openldap.git
 	branch = mdb.master3
+	update = none
